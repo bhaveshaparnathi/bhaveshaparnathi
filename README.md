@@ -4,7 +4,7 @@
 
 Welcome to my GitHub profile.
 
-I am Bhavesh Aparnathi, a Computer Engineering student passionate about Data Analytics and Business Intelligence. I enjoy working with data, creating meaningful visualizations, and transforming raw data into actionable insights.
+I am Bhavesh Aparnathi, a Computer Engineering student passionate aboutData Analytics and Business Intelligence. I enjoy working with data, creating meaningful visualizations, and transforming raw data into actionable insights.
 
 ## Connect With Me
 
@@ -33,9 +33,12 @@ I am Bhavesh Aparnathi, a Computer Engineering student passionate about Data Ana
 **Tools:** Git, GitHub, VS Code
 ---
 
-## My Approach
+## My Approach                                      
+</p>
 
-I believe in making data meaningful through analysis, visualization, and clear insights.
+
+I believe in making data meaningful through analysis,
+visualization, and clear insights.
 
 **"Turning Data into Insights."**
 
